@@ -1,7 +1,8 @@
 # hashikome/actions
 
-Shared GitHub Actions for Hashikome's products. Products deploy by GitHub release, applied on the server by infra's deploy agent; nothing here deploys: GitHub's `actions` organisation, for Hashikome. Each
-action is one folder, called as `hashikome/actions/<name>@v1.1.0`.
+Shared GitHub Actions for Hashikome's products: GitHub's `actions` organisation, for Hashikome. Each
+action is one folder, called as `hashikome/actions/<name>@<version>`. Nothing here deploys: a product
+records a GitHub release, and infra's deploy agent applies it on the server.
 
 This repository is public and holds logic only. Credentials and anything specific to a product
 (targets, services, hosts) stay in that product's repository.
