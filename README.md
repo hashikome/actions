@@ -16,8 +16,9 @@ Run the tests with `uvx pytest==9.2.0 github-release release-needed`.
 
 ## Versions
 
-One version covers every action in this repository. Products pin either a released version such as
-`@v1.1.0` (releases are immutable, so the tag never moves) or a full commit, released or not. A commit
+One version covers every action in this repository. Products pin either a released version
+(releases are immutable, so the tag never moves) or a full commit, released or not. The v1 releases
+hold only the retired Dokploy actions, so until a v2 release exists products pin a commit of `main`. A commit
 lets a product try a change before it is released. Never pin a moving tag or `main`. A change reaches
 a product when that product edits its pin. There are no moving major tags and no automated updates.
 
