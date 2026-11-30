@@ -9,9 +9,10 @@ This repository is public and holds logic only. Credentials and anything specifi
 
 | Action | What it does |
 | --- | --- |
-| [`github-release`](github-release/README.md) | Record a release for hs's deploy agent: `<repository>-<commit>` with its images' digests; never deploys |
+| [`github-release`](github-release/README.md) | Record a release for the deploy agent: `<repository>-<commit>` with its images' digests; never deploys |
+| [`release-needed`](release-needed/README.md) | Whether a push changed what runs since the latest release, so docs-only pushes release nothing |
 
-Run the tests with `uvx pytest==9.2.0 github-release`.
+Run the tests with `uvx pytest==9.2.0 github-release release-needed`.
 
 ## Versions
 

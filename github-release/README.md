@@ -1,6 +1,6 @@
 # github-release
 
-Records a release for the deploy agent on hs (infra, retire-Dokploy M2). Nothing here deploys: the
+Records a release for the platform's deploy agent. Nothing here deploys: the
 agent applies each product's latest GitHub release.
 
 The release is tagged `<repository>-<7-digit commit>` at the released commit, with `images.json`

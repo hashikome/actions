@@ -1,0 +1,22 @@
+name: Release needed
+description: Whether a push changed what runs since the latest release; docs-only pushes need none. Needs a full checkout (fetch-depth 0).
+inputs:
+  paths:
+    description: One git pathspec per line naming what runs (image sources, the stack and release files, the workflow); `:(exclude)` works.
+    required: true
+  github-token:
+    description: A token that may read the repository's releases (the job's GITHUB_TOKEN).
+    required: true
+outputs:
+  needed:
+    description: "'true' when the push should build and record a release."
+    value: ${{ steps.decide.outputs.needed }}
+runs:
+  using: composite
+  steps:
+    - id: decide
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        PATHS: ${{ inputs.paths }}
+      run: python3 "$GITHUB_ACTION_PATH/release.py"

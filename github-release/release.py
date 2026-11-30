@@ -1,7 +1,7 @@
-"""Record a release for hs's deploy agent: a GitHub release on the product's own repository, tagged
+"""Record a release for the deploy agent: a GitHub release on the product's own repository, tagged
 <repository>-<7-digit commit> at the released commit, with the images' digests as images.json.
 
-Nothing here deploys: the agent on the server applies the latest release (infra, retire-Dokploy M2).
+Nothing here deploys: the agent on the server applies the latest release.
 A re-run of the same commit marks its existing release latest again.
 """
 
